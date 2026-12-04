@@ -10,6 +10,6 @@ on:
 
 jobs:
   call-settings:
-    uses: telekom-mms/.github/.github/workflows/github_repository.yml@2c2cf7f4cb9ba221da75fdc41a0a3ea4a008cc19 # main
+    uses: telekom-mms/.github/.github/workflows/github_repository.yml@50eb5d326483f6d5b7bf58aabed266250dd99f47 # main
     secrets:
       GH_APP_CREDENTIALS_TOKEN: ${{ secrets.GH_APP_CREDENTIALS_TOKEN }}
