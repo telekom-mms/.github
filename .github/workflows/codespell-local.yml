@@ -8,4 +8,4 @@ on:  # yamllint disable-line rule:truthy
 
 jobs:
   codespell:
-    uses: "telekom-mms/.github/.github/workflows/codespell.yml@13cc259c05f3b54201b8c16136f8fdb181a0e135" # main
+    uses: "telekom-mms/.github/.github/workflows/codespell.yml@cf83f1e8bfd8d521527a322a8b0b39eb161dc6fc" # main
